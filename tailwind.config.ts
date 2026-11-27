@@ -7,10 +7,11 @@ const config: Config = {
       colors: {
         brand: {
           navy: '#0F172A',
-          amber: '#D97706',
-          gold: '#F59E0B',
-          beauty: '#9D174D',
-          scrap: '#047857',
+          blue: '#0284C7',
+          orange: '#EA580C',
+          lightning: '#FACC15',
+          beauty: '#DB2777',
+          scrap: '#16A34A',
         },
       },
       fontFamily: {
